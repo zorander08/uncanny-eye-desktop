@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Permissions for the overlay and dashboard windows","local":true,"windows":["overlay","dashboard"],"permissions":["core:default","core:window:allow-start-dragging"]}}
